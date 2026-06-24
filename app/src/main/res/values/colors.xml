@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Bảng màu hiện đại tối giản -->
+    <color name="mau_chinh">#F97316</color>
+    <color name="mau_chinh_dam">#C2410C</color>
+    <color name="mau_phu">#FB923C</color>
+    <color name="mau_nen">#FFF7ED</color>
+    <color name="mau_nen_card">#FFFFFFFF</color>
+    <color name="mau_chu">#162033</color>
+    <color name="mau_chu_phu">#6B7280</color>
+    <color name="mau_thanh_cong">#169B62</color>
+    <color name="mau_loi">#D64545</color>
+    <color name="mau_canh_bao">#D99800</color>
+    <color name="mau_vien">#D9E1EC</color>
+    <color name="mau_surface_2">#FFEDD5</color>
+    <color name="mau_chip">#FFEDD5</color>
+    <color name="mau_chip_text">#9A3412</color>
+    <color name="mau_icon_nhat">#FDBA74</color>
+</resources>

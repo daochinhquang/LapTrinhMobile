@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Quyền đọc ảnh từ thiết bị -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:name=".CuaHangKinhMatApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CuaHangKinhMat"
+        android:requestLegacyExternalStorage="true">
+        
+        <activity
+            android:name=".activity.DangNhapActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity android:name=".activity.DangKyActivity" />
+        <activity android:name=".activity.TrangChuActivity" />
+        <activity android:name=".activity.AdminActivity" />
+        <activity android:name=".activity.QuanLySanPhamActivity" />
+        <activity android:name=".activity.QuanLyDonHangActivity" />
+        <activity android:name=".activity.QuanLyNguoiDungActivity" />
+        <activity android:name=".activity.ThongKeActivity" />
+        <activity android:name=".activity.GioHangActivity" />
+        <activity android:name=".activity.DonHangCuaToiActivity" />
+        <activity android:name=".activity.TaiKhoanActivity" />
+        <activity android:name=".activity.ChiTietSanPhamActivity" />
+        <activity android:name=".activity.ChiTietDonHangActivity" />
+        
+    </application>
+
+</manifest>

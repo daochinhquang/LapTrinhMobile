@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CuaHangKinhMat" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/mau_chinh</item>
+        <item name="colorPrimaryVariant">@color/mau_chinh_dam</item>
+        <item name="colorPrimaryDark">@color/mau_chinh_dam</item>
+        <item name="colorSecondary">@color/mau_phu</item>
+        <item name="colorAccent">@color/mau_phu</item>
+        <item name="colorSurface">@color/mau_nen_card</item>
+        <item name="android:windowBackground">@color/mau_nen</item>
+        <item name="android:statusBarColor">@color/mau_nen</item>
+        <item name="android:navigationBarColor">@color/mau_nen</item>
+    </style>
+</resources>

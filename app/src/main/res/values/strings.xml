@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cửa Hàng Kính Mắt</string>
+    
+    <!-- Đăng nhập -->
+    <string name="dang_nhap">Đăng Nhập</string>
+    <string name="ten_dang_nhap">Tên đăng nhập</string>
+    <string name="mat_khau">Mật khẩu</string>
+    <string name="chua_co_tai_khoan">Chưa có tài khoản? Đăng ký ngay</string>
+    
+    <!-- Đăng ký -->
+    <string name="dang_ky">Đăng Ký</string>
+    <string name="xac_nhan_mat_khau">Xác nhận mật khẩu</string>
+    <string name="ho_ten">Họ và tên</string>
+    <string name="email">Email</string>
+    <string name="so_dien_thoai">Số điện thoại</string>
+    <string name="dia_chi">Địa chỉ</string>
+    <string name="quay_lai">Quay lại</string>
+    
+    <!-- Trang chủ -->
+    <string name="trang_chu">Trang Chủ</string>
+    <string name="gio_hang">Giỏ Hàng</string>
+    <string name="don_hang">Đơn Hàng</string>
+    <string name="tai_khoan">Tài Khoản</string>
+    <string name="dang_xuat">Đăng Xuất</string>
+    <string name="mo_menu">Mở menu</string>
+    <string name="dong_menu">Đóng menu</string>
+    
+    <!-- Admin -->
+    <string name="quan_ly_san_pham">Quản Lý Sản Phẩm</string>
+    <string name="quan_ly_don_hang">Quản Lý Đơn Hàng</string>
+    <string name="quan_ly_nguoi_dung">Quản Lý Người Dùng</string>
+    <string name="thong_ke">Thống Kê</string>
+    
+    <!-- Sản phẩm -->
+    <string name="ten_san_pham">Tên sản phẩm</string>
+    <string name="mo_ta">Mô tả</string>
+    <string name="gia">Giá</string>
+    <string name="so_luong_ton">Số lượng tồn</string>
+    <string name="thuong_hieu">Thương hiệu</string>
+    <string name="loai_kinh">Loại kính</string>
+    <string name="them_san_pham">Thêm Sản Phẩm</string>
+    <string name="cap_nhat">Cập Nhật</string>
+    <string name="xoa">Xóa</string>
+    <string name="them_vao_gio">Thêm Vào Giỏ</string>
+    
+    <!-- Đơn hàng -->
+    <string name="ma_don_hang">Mã đơn hàng</string>
+    <string name="ngay_dat">Ngày đặt</string>
+    <string name="tong_tien">Tổng tiền</string>
+    <string name="trang_thai">Trạng thái</string>
+    <string name="dia_chi_giao">Địa chỉ giao hàng</string>
+    <string name="dat_hang">Đặt Hàng</string>
+    
+    <!-- Trạng thái đơn hàng -->
+    <string name="cho_xac_nhan">Chờ xác nhận</string>
+    <string name="dang_giao">Đang giao</string>
+    <string name="hoan_thanh">Hoàn thành</string>
+    <string name="huy">Hủy</string>
+    
+    <!-- Loại kính -->
+    <string name="kinh_can">Kính cận</string>
+    <string name="kinh_ram">Kính râm</string>
+    <string name="kinh_thoi_trang">Kính thời trang</string>
+    
+    <!-- Khác -->
+    <string name="tim_kiem">Tìm kiếm</string>
+    <string name="luu">Lưu</string>
+    <string name="huy_bo">Hủy bỏ</string>
+    <string name="xac_nhan">Xác nhận</string>
+    <string name="so_luong">Số lượng</string>
+</resources>
